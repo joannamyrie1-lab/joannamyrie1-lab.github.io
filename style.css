@@ -466,3 +466,19 @@ footer a {
         scroll-behavior: auto;
     }
 }
+/* Ensure three project columns on desktop */
+@media (min-width: 1024px) {
+    .project-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .project-card {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .project-card img {
+        width: 100%;
+        max-width: 100%;
+    }
+}
