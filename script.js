@@ -38,7 +38,7 @@ const projects = [
     },
     {
         title: "Budget Tracker",
-        category: "UI/UX Design",
+        category: "UX Design",
         image: "images/project2.jpg",
         alt: "Screenshot of the Budget Track application landing page",
         description: "This interactive application focused on creating a simple and user-friendly budgeting application. The goal was to help users keep track of their spending and manage their finances more easily."
