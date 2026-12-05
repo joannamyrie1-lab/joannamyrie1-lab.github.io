@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive UI</title>
+    <style>
+        .card {
+            padding: 25px;
+            border: 1px solid gray;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            background: lightblue;
+        }
+
+        button {
+            padding: 12px 20px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        button:focus {
+            outline: 3px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Interactive Component</h1>
+
+    <div class="card">
+        <h2>Web Design</h2>
+        <p>Move the pointer over this card.</p>
+        <button>Learn More</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Responsive Student Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: white;
+            color: black;
+        }
+
+        .hero {
+            padding: 60px;
+            text-align: center;
+            background: #eaf3ff;
+        }
+
+        .cta {
+            padding: 12px 20px;
+            background: navy;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 25px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .tabs {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .tabs button {
+            padding: 10px 20px;
+            margin: 5px;
+            background: #eaf3ff;
+            border: 1px solid navy;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:focus {
+            outline: 3px solid orange;
+        }
+
+        .dark {
+            background: #111;
+            color: white;
+        }
+
+        .dark .hero {
+            background: #333;
+        }
+
+        .dark .tabs button {
+            background: #444;
+            color: white;
+            border-color: white;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 30px;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <h1>Welcome to My Student Website</h1>
+        <p>Explore Here.</p>
+        <button class="cta">Learn More</button>
+        <button id="theme" class="cta">Dark Mode</button>
+    </section>
+
+    <section class="cards">
+        <div class="card">My Classes</div>
+        <div class="card">Study Guide</div>
+        <div class="card">My Projects</div>
+    </section>
+
+    <section class="tabs">
+        <h2>Explore More</h2>
+        <button>Classes</button>
+        <button>Study Guide</button>
+        <button>Projects</button>
+    </section>
+
+    <script>
+        const theme = document.getElementById("theme");
+
+        theme.addEventListener("click", function() {
+            document.body.classList.toggle("dark");
+        });
+    </script>
+</body>
+</html>

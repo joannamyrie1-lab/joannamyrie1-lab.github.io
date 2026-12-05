@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Navigation</title>
+
+    <!-- Sets the webpage width to match the device screen width.
+         Displays the page at normal scale (100%) when it first loads. 
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0"> -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        nav {
+            /*display: block;  The menu gets thinner */
+            /*display: inline;The navigation doesnt have a full width*/
+            display: flex; /*the navigation are in a flexible row.*/
+            background: #0d1726;
+        }
+
+        nav a {
+            color: white;
+            padding: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background: red;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            nav a {
+                border-bottom: 1px solid #263244;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#">🏠 Home</a>
+        <a href="#">👤 About</a>
+        <a href="#">🎓 Programs</a>
+        <a href="#">📋 Admissions</a>
+        <a href="#">📁 Resources</a>
+        <a href="#">✉️ Contact</a>
+    </nav>
+
+    <h1>My Website</h1>
+</body>
+</html>

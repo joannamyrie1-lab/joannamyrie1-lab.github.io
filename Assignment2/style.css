@@ -1,0 +1,306 @@
+
+/* Question 3: Accessibility and Readable Design */
+/* Uses readable colors, text, and keyboard focus styles */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #172B4D;
+    margin: 0;
+}
+
+header {
+    background-color: #123B87;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #FACC15;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #172B4D;
+    text-decoration: underline;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #123B87;
+    color: white;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    color: #123B87;
+}
+
+footer {
+    background-color: #123B87;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Shows a visible outline when using the keyboard */
+a:focus, button:focus, input:focus,
+select:focus, textarea:focus {
+    outline: 3px solid #B45309;
+    outline-offset: 3px;
+}
+
+/* Question 6: Responsive Class Schedule Table */
+/* for the table and allows scrolling on small screens */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    color: #123B87;
+}
+
+th {
+    background-color: #123B87;
+    color: white;
+    padding: 12px;
+    border: 1px solid #172B4D;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #172B4D;
+}
+
+tr:nth-child(even) {
+    background-color: #EAF3FF;
+}
+
+table {
+    min-width: 500px;
+}
+
+/* Question 7: Student Registration Form Styling */
+/* for the form using the website colors */
+
+form {
+    background-color: #EAF3FF;
+    padding: 25px;
+    border: 2px solid #123B87;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* for the form labels */
+label {
+    color: #172B4D;
+    font-weight: bold;
+}
+
+/* for the text fields and dropdown menu */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #123B87;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* for the study time section */
+fieldset {
+    border: 1px solid #123B87;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+legend {
+    color: #123B87;
+    font-weight: bold;
+}
+
+/* for the form buttons */
+button {
+    background-color: #FACC15;
+    color: #172B4D;
+    padding: 12px 20px;
+    border: 2px solid #123B87;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Changes the button color when hovered */
+button:hover {
+    background-color: #123B87;
+    color: white;
+}
+
+/* Question 7: Responsive Form */
+/* Adjusts the form on smaller screens */
+@media screen and (max-width: 600px) {
+    form {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    input, select, textarea {
+        max-width: 100%;
+    }
+}
+
+/* Question 8: for the study tip message, the radio buttons and study advice */
+
+input[name="studyGoal"] {
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* for the study goal labels */
+input[name="studyGoal"] + label {
+    color: #172B4D;
+    font-weight: bold;
+}
+
+/* for the advice displayed after clicking the button */
+#studyTip {
+    color: #123B87;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Makes the study goal buttons easier to see */
+input[name="studyGoal"]:focus {
+    outline: 3px solid #B45309;
+    outline-offset: 3px;
+}
+
+/* Question 9: for the message displayed after submitting the form */
+
+#confirmationMessage {
+    color: #123B87;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Question 10: dark mode based on device settings */
+
+@media (prefers-color-scheme: dark) {
+
+    /* Changes the main background and text */
+    body {
+        background-color: #121826;
+        color: white;
+    }
+
+    /* Changes the header and footer */
+    header, footer {
+        background-color: #091B3A;
+        color: white;
+    }
+
+    nav {
+        background-color: #FACC15;
+    }
+
+    nav a {
+        color: #172B4D;
+    }
+
+    /* Changes section headings */
+    h2, h3 {
+        color: #FACC15;
+    }
+
+    /*registration form background */
+    form {
+        background-color: #1E293B;
+        border-color: #FACC15;
+    }
+
+    /* form labels */
+    label, legend {
+        color: white;
+    }
+
+    input, select, textarea {
+        background-color: #FFFFFF;
+        color: #172B4D;
+    }
+
+    /* Changes the table caption */
+    caption {
+        color: #FACC15;
+    }
+
+    /* Changes the table headings */
+    th {
+        background-color: #123B87;
+        color: white;
+    }
+
+    /*  table rows */
+    td {
+        background-color: #1E293B;
+        color: white;
+    }
+
+    /* buttons */
+    button {
+        background-color: #FACC15;
+        color: #172B4D;
+    }
+
+    /* Changes button colors hovered */
+    button:hover {
+        background-color: #123B87;
+        color: white;
+    }
+
+    /* Changes the registration confirmation */
+    #confirmationMessage {
+        color: #FACC15;
+    }
+
+    /* goal labels */
+    input[name="studyGoal"] + label {
+        color: white;
+    }
+}
+
+

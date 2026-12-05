@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        #feedback {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        .error {
+            color: red;
+        }
+
+        .success {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <form id="form">
+        <label for="name">Name:</label>
+        <input id="name" type="text">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="feedback" aria-live="polite"></p>
+
+    <script>
+        const form = document.getElementById("form");
+        const nameInput = document.getElementById("name");
+        const feedback = document.getElementById("feedback");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const value = nameInput.value.trim();
+
+            if (value.length < 3) {
+                feedback.textContent = "Enter at least 3 characters.";
+                feedback.className = "error";
+            } else {
+                feedback.textContent = "Form accepted.";
+                feedback.className = "success";
+            }
+        });
+    </script>
+</body>
+</html>

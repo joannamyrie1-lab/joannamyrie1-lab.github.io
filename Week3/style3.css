@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+}
+.box {
+    padding: 20px;
+    border: 2px solid blue;
+    margin: 30px;
+}
+.cards {
+    display: flex;
+    gap: 30px;
+}
+.card {
+    padding: 30px;
+    background-color: white;
+    box-shadow: 0 8px 20px gray;
+}

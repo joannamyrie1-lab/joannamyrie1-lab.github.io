@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student web development portfolio showcasing frontend projects and design skills.">
+
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #142b49;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #142b49, #245a91);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 15px auto 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #1764b0;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero .button {
+            background-color: white;
+            color: #142b49;
+        }
+
+        .button:hover {
+            opacity: 0.85;
+        }
+
+        section {
+            padding: 40px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #142b49;
+            font-size: 30px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(min(100%, 250px), 1fr)
+            );
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .project-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            border-top: 5px solid #245a91;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-card h3 {
+            color: #142b49;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e3a5f;
+            padding: 5px 12px;
+            border-radius: 15px;
+            margin-right: 5px;
+            font-size: 13px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #64748b;
+            border-radius: 6px;
+            font: inherit;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 4px;
+        }
+
+        #status {
+            color: #166534;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #142b49;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 45px 20px;
+            }
+
+            section {
+                padding: 30px 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">My Portfolio</div>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction section -->
+
+        <section class="hero" id="home">
+
+            <h1>Welcome to My Portfolio</h1>
+
+            <p>Design | Develop | Create</p>
+
+            <p>
+                I am a student interested in web development,
+                technology, and creating responsive websites
+                that provide a positive user experience.
+            </p>
+
+            <a href="#projects" class="button">
+                Explore My Projects
+            </a>
+
+        </section>
+
+        <!-- Projects section -->
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="projects">
+
+                <article class="project-card">
+
+                    <h3>Student Website</h3>
+
+                    <p>
+                        A responsive student website designed
+                        to organize classes, study resources,
+                        and academic projects.
+                    </p>
+
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>Study Goals Planner</h3>
+
+                    <p>
+                        An interactive webpage that helps
+                        students organize their study goals
+                        and manage academic responsibilities.
+                    </p>
+
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Responsive Design</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact section -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Name</label>
+
+                <input type="text" id="name"
+                    name="name" required>
+
+                <label for="email">Email</label>
+
+                <input type="email" id="email"
+                    name="email" required>
+
+                <label for="message">Message</label>
+
+                <textarea id="message" name="message"
+                    required></textarea>
+
+                <button type="submit" class="button">
+                    Send Message
+                </button>
+
+                <p id="status" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio | Web Development</p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                document.getElementById("status")
+                    .textContent =
+                    "Thank you! The form was completed successfully.";
+
+                this.reset();
+            });
+    </script>
+
+</body>
+</html>

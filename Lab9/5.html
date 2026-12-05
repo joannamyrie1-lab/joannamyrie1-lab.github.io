@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <title>Mobile Performance</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        button {
+            padding: 14px 20px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Responsive Page</h1>
+
+    <button id="button">Test Interaction</button>
+
+    <script>
+        button.onclick = () => button.textContent = "Done";
+    </script>
+
+</body>
+</html>

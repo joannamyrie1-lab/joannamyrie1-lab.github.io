@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Grid</title>
+
+    <style>
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            /*allows number of columns to change with size*/
+            gap: 20px;
+        }
+
+        .card {
+            background: lightgray;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Responsive Grid</h1>
+
+        <div class="grid">
+            <div class="card">Web Design</div>
+            <div class="card">Flexbox</div>
+            <div class="card">CSS Grid</div>
+            <div class="card">Accessibility</div>
+        </div>
+
+    </div>
+
+</body>
+</html>

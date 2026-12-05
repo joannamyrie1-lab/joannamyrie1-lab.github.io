@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Events</title>
+</head>
+<body>
+    <h1 id="title">Original Text</h1>
+    <button id="change">Change Text</button>
+
+    <script>
+        const title = document.getElementById("title");
+        const button = document.getElementById("change");
+
+        button.addEventListener("click", function() {
+            title.textContent = "Text Updated!";
+            console.log("Button clicked!");
+        });
+    </script>
+</body>
+</html>

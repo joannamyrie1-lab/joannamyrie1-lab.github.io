@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validation</title>
+</head>
+<body>
+    <h1>Create Account</h1>
+
+    <form>
+        <label for="name">Name</label><br>
+        <input id="name" required minlength="3"
+               maxlength="20"><br><br>
+
+        <label for="email">Email</label><br>
+        <input id="email" type="email"
+               placeholder="name@example.com"
+               required><br><br>
+
+        <label for="code">Code</label><br>
+        <input id="code" pattern="[0-9]{4}"
+               required><br><br>
+
+        <button type="submit">Create Account</button>
+    </form>
+</body>
+</html>

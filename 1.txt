@@ -1,0 +1,7 @@
+https://github.com/joannamyrie1/Lab10-GitHub
+
+1. Git is a version control system that allows users to track any changes made in project files while GitHub is an online platform that allows users to store Git repositories, share projects, and share with others.
+
+2.A fork creates a personal copy of an existing repository on GitHub. A clone downloads a copy of a repository to a local computer so the user can make changes.
+
+3. A commit saves a record of changes in the local repository. A push uploads those committed changes to the online GitHub repository so they can be viewed and accessed online.

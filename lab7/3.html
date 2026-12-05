@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive UI</title>
+    <style>
+        .dark {
+            background: #111;
+            color: white;
+        }
+
+        #info {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <button id="theme">Toggle Dark Mode</button>
+    <button id="show">Show / Hide</button>
+
+    <p id="info">Interactive content</p>
+
+    <script>
+        theme.addEventListener("click", function() {
+            document.body.classList.toggle("dark");
+        });
+
+        show.addEventListener("click", function() {
+            info.hidden = !info.hidden;
+        });
+    </script>
+</body>
+</html>

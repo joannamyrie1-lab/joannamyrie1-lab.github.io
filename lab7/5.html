@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic List</title>
+</head>
+<body>
+    <h1>Topics</h1>
+    <ul id="list"></ul>
+
+    <script>
+        const topics = ["HTML", "CSS", "JavaScript", "Accessibility"];
+        const user = { name: "Joanna", active: true };
+
+        topics.forEach(function(topic) {
+            list.innerHTML += "<li>" + topic + "</li>";
+        });
+
+        console.log(user);
+    </script>
+</body>
+</html>

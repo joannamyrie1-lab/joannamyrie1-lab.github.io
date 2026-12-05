@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Form</title>
+    <style>
+        form {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, button {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        input:focus, button:focus {
+            outline: 3px solid blue;
+        }
+
+        button {
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Login</h1>
+
+        <label for="user">Username</label>
+        <input id="user" required>
+
+        <label for="pass">Password</label>
+        <input id="pass" type="password" required>
+
+        <button>Login</button>
+    </form>
+</body>
+</html>

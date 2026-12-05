@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Question 4: Navigation and Semantic  -->
+    <!-- adding links to different sections within the same webpage. -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Question 1: HTML Structure -->
+    <!-- This section is the main heading, two paragraphs,
+         a list, and a horizontal rule. -->
+
+    <h1 id="home"> Welcome to My Website</h1>
+    <!-- Question 6: Class and ID Selectors
+        so they can have the same CSS style. -->
+    <p class="highlight">
+        This webpage highlights the HTML5 and CSS3 
+            I have learned in this course.
+    </p>
+
+    <p class="highlight">
+        HTML is for the structure while CSS
+        controls its appearance and layout.
+    </p>
+
+    <h2 id=""special heading>Topics covered</h2>
+
+    <ul>
+        <li>HTML Structure</li>
+        <li>CSS Styling</li>
+        <li>Flexbox</li>
+    </ul>
+
+    <hr>
+        <!-- Question 2: Images and Accessibility -->
+        <!-- This image uses src, alt, width, and height.
+            The alt text makes the image available to users who cannot see it. -->
+
+    <h2>Website Image</h2>
+
+    <img src="background.jpg"
+        alt="A landscape image used on my webpage"
+        width="500"
+        height="300">
+
+    <!-- Question 3: Hyperlinks -->
+    
+
+    <h2>My Links</h2>
+
+    <p>
+        <a href="https://www.fiu.edu">Visit FIU Website</a><!-- An external link -->
+    </p>
+
+    <p>
+        <a href="#about">Go to About Section</a> <!--an internal page link -->
+    </p>
+
+    <p>
+        <a href="https://www.google.com" target="_blank">Open Google in a New Tab</a> <!--link that opens in a new browser. -->
+    </p>
+     <!-- Question 4: Page Sections -->
+    
+
+    <section id="about"> <!--destination for about-->
+        <h2>About</h2>
+        <p>Information about my webpage.</p>
+    </section>
+
+</html>
+    <section id="services"> <!--destination for Services-->
+        <h2>Services</h2>
+        <!-- Question 8: Using flexbox to show the cards horizontal and wrap them -->
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Creating websites using HTML and CSS.</p>
+        </div>
+        <div class="card">
+            <h3>Responsive Design</h3>
+            <p>Creating webpages that work well on different screen sizes.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Design</h3>
+            <p>Using colors and layouts to create fun and engaging webpages.</p>
+        </div>
+    </div>
+    </section>
+    <!-- Question 9: CSS Buttons 
+        use CSS hover and active states to change colors when interacted with. -->
+
+    <section>
+        <h2>Explore More</h2>
+
+        <button class="button-one">Learn More</button>
+        <button class="button-two">Explore</button>
+        <button class="button-three">Get Started</button>
+    </section>
+
+    <section id="contact"><!--destination for contact-->
+        <h2>Contact</h2>
+        <p>My contact information.</p>
+    </section>
+</body>

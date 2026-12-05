@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .dark {
+            background: #111;
+            color: white;
+        }
+
+        button {
+            padding: 8px;
+            margin: 10px 5px 10px 0;
+        }
+
+        button:focus {
+            outline: 3px solid orange;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+    </nav>
+
+    <h1 id="heading">My Website</h1>
+
+    <button id="update">Update Heading</button>
+    <button id="theme">Dark Mode</button>
+
+    <script>
+        update.addEventListener("click", function() {
+            heading.textContent = "Welcome!";
+        });
+
+        theme.addEventListener("click", function() {
+            document.body.classList.toggle("dark");
+        });
+    </script>
+</body>
+</html>

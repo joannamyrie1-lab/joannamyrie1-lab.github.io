@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en"> <!-- Sets the website language to English -->
+<head>
+    
+    <script src="script.js" defer></script><!-- Connects JavaScript file to website -->
+    <meta charset="UTF-8"> <!-- So the website displays  the text or symbols correctly--> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- So the website fit different screen sizes -->
+    <title>My Student Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Question 1: HTML Structure and Navigation -->
+
+    <header>
+        <h1>Student Planner</h1>
+        <p>Stay Organized and Focused.</p>
+    </header>
+
+    
+
+    <!-- Question 3:  Navigation links-->
+    
+    <nav aria-label="Main navigation"> 
+        <a href="#home">Home</a>
+        <a href="#classes">My Classes</a>
+        <a href="#study">Study Tips</a>
+        <a href="#register">Student Registration</a>
+    </nav>
+
+
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome !</h2>
+            <p>
+                This website helps students organize their
+                classes, manage schedules, and
+                improve their study habits.
+            </p>
+        </section>
+
+        
+<!-- Question 6: HTML Table w/ responsive layout: a weekly class schedule with five classes -->
+
+<section id="classes">
+
+    <h2>My Classes</h2>
+
+    
+    <div class="table-container"><!-- Container so the table can still scroll on smaller screens -->
+
+        <table>           
+            <caption>Weekly Class Schedule</caption><!-- table title -->
+
+            <!-- column headings -->
+            <tr>
+                <th>Class</th>
+                <th>Day</th>
+                <th>Time</th>
+            </tr>
+
+            <!-- scheduled classes -->
+            <tr>
+                <td>Web Design</td>
+                <td>Monday</td>
+                <td>2:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>Psychology</td>
+                <td>Tuesday</td>
+                <td>9:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Computer Operating Systems</td>
+                <td>Wednesday</td>
+                <td>11:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>College Mathematics</td>
+                <td>Thursday</td>
+                <td>12:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td>Friday</td>
+                <td>1:00 PM</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section> <!-- classes section-->
+
+        
+    <!-- Question 2: Video, Captions, and Image -->
+    <section id="study">
+
+        <h2>Study Tips</h2>
+        <!-- Adds an image and image description to the Study Tips section -->
+        <img src="image.jpg"
+            alt="Student studying at a desk with books and a laptop"
+            width="400">
+
+        <h3>Choose Your Study Goal</h3>
+        
+        <video width="500" controls> <!-- Adds a video with play and pause controls -->
+
+            <source src="media.mp4" type="video/mp4">
+
+        <!-- Adds captions to the video -->
+            <track src="captions.vtt"
+                kind="captions"
+                srclang="en"
+                label="English"
+                default>
+                Your browser does not support this video.
+
+            </video>
+            
+            <!-- Question 8: Choose Study Goal so students can choose a main goal and get a study tip -->
+
+            
+            <p>To recieve advice based on your goal, select your main goal. </p>
+
+            <!-- buttons for the different study goals -->
+            <input type="radio" id="grades" name="studyGoal" value="grades">
+            <label for="grades">Improve Grades</label>
+            <br>
+
+            <input type="radio" id="time" name="studyGoal" value="time">
+            <label for="time">Better time management</label>
+            <br>
+            
+            <input type="radio" id="routine" name="studyGoal" value="routine">
+            <label for="routine">Create a Steady Routine</label>
+            <br>
+
+            <input type="radio" id="organization" name="studyGoal" value="organization">
+            <label for="organization">Organization</label>
+            <br><br>
+
+            <br><br>
+
+            <!-- to call the JavaScript button function -->
+            <button type="button" onclick="showStudyTip()">Get Study Tip</button>
+ 
+          <!--  <p id="studyTip"></p> Display tip-->
+
+
+
+        </section>
+
+
+        <!-- <section id="register">
+            <h2>Student Registration</h2>
+            <p>Register to start planning your semester.</p>
+        </section>-->
+        
+    <!-- Question 4: Forms -->
+    <!-- Creates a registration form with different types of input -->
+
+        <section id="register">
+
+            <h2>Student Registration</h2>
+            <p>Fill out the form to get started on your semester planning.</p>
+
+            <form id="studentForm">
+
+                <!-- 
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"> -->
+                
+                <!-- Enter a name between 3 and 20 characters -->
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                    minlength="3" maxlength="20" required>
+                <br><br> 
+
+                <!-- 
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+                 -->
+                <!-- A valid email address required -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <!-- 
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"> -->
+                
+                <!-- Enter a password with at least 8 characters -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                    minlength="8" required>
+                <br><br> 
+                
+                <!-- Enter student code with exactly 4 numbers -->
+                <label for="studentCode">Student Code:</label>
+                <input type="text" id="studentCode" name="studentCode"
+                    pattern="[0-9]{4}" maxlength="4"
+                    title="Enter exactly 4 numbers" required>
+                <br><br>
+
+              <!--
+                <label for="classes">Number of Classes being Taken:</label>
+                <input type="number" id="classes" name="classes" min="1" max="8"> -->
+                
+                <!-- The student can only enter 1 to 8 classes -->
+                <label for="classes">Number of Classes Being Taken:</label>
+                <input type="number" id="classes" name="classes"
+                    min="1" max="8" required>
+                <br><br>
+
+                <!-- Date input for an upcoming assignment deadline -->
+                <label for="dueDate">Next Due Date:</label>
+                <input type="date" id="dueDate" name="dueDate">
+                <br><br>
+
+                <!-- Checkbox for receiving study reminders -->
+                <input type="checkbox" id="reminders" name="reminders">
+                <label for="reminders">Receive Study Reminders</label>
+                <br><br>
+
+                <!-- Radio buttons for preferred study time -->
+                <fieldset>
+                    <legend>Preferred Study Time:</legend>
+
+                    <input type="radio" id="morning" name="studyTime" value="Morning">
+                    <label for="morning">Morning</label>
+
+                    <input type="radio" id="afternoon" name="studyTime" value="Afternoon">
+                    <label for="afternoon">Afternoon</label>
+
+                    <input type="radio" id="evening" name="studyTime" value="Evening">
+                    <label for="evening">Evening</label>
+                </fieldset>
+                <br>
+
+                <!-- Dropdown menu for the student's main study goal -->
+                <label for="goal">Main Study Goal:</label>
+                <select id="goal" name="goal">
+                    <option value="">Select a Goal</option>
+                    <option value="Organization">Organization</option>
+                    <option value="Grades">Improve Grades</option>
+                    <option value="Time">Better time management</option>
+                    <option value="Focus">Create a Steady Routine</option>
+                </select>
+                <br><br> 
+
+                <!-- Textarea for additional notes -->
+                <label for="notes">Additional Notes:</label>
+                <br>
+                <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+                <br><br>
+
+               
+                <!-- Question 9: Submits the form and clears the fields when reset -->
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+
+            </form>
+            
+            <p id="confirmationMessage" aria-live="polite"></p><!-- Shows a message after registration -->
+
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Student Planner</p>
+    </footer>
+
+</body>
+</html>

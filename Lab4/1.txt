@@ -1,0 +1,4 @@
+1. The image is adjusting to match the browser size.
+2.The css code uses max-width: 100% and height: auto;
+3.The website does not display properly when the viewport is removed
+4.

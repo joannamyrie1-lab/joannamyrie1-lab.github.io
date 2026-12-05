@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox</title>
+
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-between;
+            /* makes the space between the buttons spread accross the available width of the page*/
+            /*justify-content: center; aligns content in the center*/
+            gap: 20px;
+            flex-direction: column;
+            /* makes the direction of the containers change to comlumns instead of side by side*/
+        }
+
+        .box {
+            background: blue;
+            color: white;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Flexbox Example</h1>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+</body>
+</html>

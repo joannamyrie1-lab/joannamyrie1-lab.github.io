@@ -1,0 +1,127 @@
+/* Question 5: External CSS Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222222;
+    margin: 20px;
+    padding: 20px;
+}
+/* For the main heading of the webpage. */
+h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #c94f7c;
+}
+/* For the navigation menu and the links. */
+
+nav {
+    background-color: #f4a7bb;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+/* Question 6: */
+
+.highlight {
+    background-color: #ffe4ec;
+    padding: 10px;
+}
+
+/* The special-heading ID gives the heading
+   its own color. */
+
+#special-heading {
+    color: #b76edb;
+}
+/* Question 7: CSS Box Model */
+
+.card {
+    background-color: #fff5f8;
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid #f4a7bb;
+    box-shadow: 0 4px 8px #cccccc;
+    flex:1; /*lets your three cards use the available space.*/
+}
+/* Question 8: Flexbox*/
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Question 9: CSS Buttons and Interaction */
+/* These styles give the three buttons different colors
+   and change colors during hover. */
+button {
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+   /* Button One - Pink */
+.button-one {
+    background-color: #d94f87;
+}
+
+.button-one:hover {
+    background-color: #bd3d70;
+}
+
+.button-one:active {
+    background-color: #963057;
+}
+
+
+/* Button Two - Purple */
+.button-two {
+    background-color: #a66ac7;
+}
+
+.button-two:hover {
+    background-color: #8b52ad;
+}
+
+.button-two:active {
+    background-color: #6d3d8a;
+}
+
+
+/* Button Three - blue */
+/* Button Three - Blue */
+.button-three {
+    background-color: #4f8fe8;
+}
+
+.button-three:hover {
+    background-color: #3676cf;
+}
+
+.button-three:active {
+    background-color: #245aa8;
+}
+/* Question 10: CSS Background Image */
+/* changing the image to a background image.
+   The background size and position of how the image is displayed. */
+
+body {
+    background-image: url("background.jpg"); /*moon image changed to background.*/
+    background-size: cover; /*makes image fill the Contact section.*/
+    background-position: center;
+    background-repeat: no-repeat;    
+    color: white;
+    padding: 80px 30px;
+}
+/* Changing Text color*/
+h1, h2, h3 {
+    color: #222222;
+}
+* {
+    color: #222222;
+}

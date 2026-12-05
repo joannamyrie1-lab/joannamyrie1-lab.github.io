@@ -1,0 +1,7 @@
+1. When I remove viewport, the page does not scale properly on a mobile device. The viewport meta makes the webpage match the width of the device screen.
+
+2. With display: flex, the menu is in a flexible row. With block, the menu acts like a block-level. With inline, the navigation does not behave like a full width , and inline-block combines inline and block.
+
+3.With hover the background behind where the link hovers is changing color because of the nav a:hover CSS rule.
+
+4. When the browser width is 768 pixels or smaller, the menu links change from a horizontal  to a vertical column. The @media (max-width: 768px) rule and flex-direction: column are responsible for this change.
